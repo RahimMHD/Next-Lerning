@@ -59,6 +59,13 @@ export default function Home() {
             Documentation
           </a>
         </div>
+        <div>
+          <h3>Learn More from youtube nextjs and other languages</h3>
+          <ul>
+            <li><a href="https://www.youtube.com/watch?v=4eOBZ9d7c4Y" target="_blank" rel="noopener noreferrer">Next.js Tutorial for Beginners</a></li>
+            <li><a href="https://www.youtube.com/watch?v=8D700k1g2gI" target="_blank" rel="noopener noreferrer">Next.js 13 Features</a></li>
+          </ul>
+        </div>
       </main>
     </div>
   );
