@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-html-link-for-pages */
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -27,7 +28,23 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <header className="flex justify-around bg-blue-200 text-white p-4">
+          <h1 className="text-xl font-bold">My App</h1>
+
+          <ul className="flex space-x-4 mt-2">
+            <li><a href="/" className="hover:underline">Home</a></li>
+            <li><a href="/about" className="hover:underline">About</a></li>
+            <li><a href="/products" className="hover:underline">Products</a></li>
+          </ul>
+        </header>
+
+        {children}
+      
+        <footer className="absolute bottom-0 w-full bg-blue-200 flex justify-center items-center text-white p-4">
+          <p>&copy; 2023 My App. All rights reserved.</p>
+        </footer>
+      </body>
     </html>
   );
 }
